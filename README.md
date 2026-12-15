@@ -52,14 +52,3 @@ of `run_debd.py`. Every script lists its options with `--help`.
 `reference_results/` contains precomputed results of the Strudel and oSLRAU
 baselines. [`RuPCCL/docs/PSEUDOCODE_MAP.md`](RuPCCL/docs/PSEUDOCODE_MAP.md)
 shows where the algorithms of the paper are implemented.
-
-## Citation
-
-```bibtex
-@inproceedings{wagner2027online,
-  title     = {Online Structure Learning of Probabilistic Circuits},
-  author    = {Wagner, Stefan and Kuttetira, Anish and Choi, YooJung},
-  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
-  year      = {2027}
-}
-```
