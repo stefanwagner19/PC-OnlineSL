@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Native build output
+RuPCCL/rupccl_rs/target/
+*.so
+
+# Data fetched by cli/download_data.py
+data/*.data
+data/mnist/
+
+# Experiment output
+results/*
+!results/.gitkeep
+
+# Output of cli/prepare_natural_drift.py
+*_rebuilt.npz

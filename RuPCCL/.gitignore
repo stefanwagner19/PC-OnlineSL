@@ -1,0 +1,4 @@
+/rupccl_rs/target/
+**/__pycache__/
+*.py[cod]
+*.so
